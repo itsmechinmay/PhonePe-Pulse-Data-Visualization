@@ -2,7 +2,7 @@
 
 Interactive Tableau dashboard on PhonePe Pulse data (2018 to 2022).
 
-**Live dashboard:** PASTE_YOUR_TABLEAU_PUBLIC_LINK_HERE
+**Live dashboard:**https://public.tableau.com/app/profile/chinmay.lokhande/viz/Book1_17985524696330/OverviewDashboard?publish=yes)
 
 ## Features
 - India state map
