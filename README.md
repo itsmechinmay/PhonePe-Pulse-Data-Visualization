@@ -1,4 +1,5 @@
 # PhonePe Pulse Data Visualization and Exploration
+**Submitted by:** Chinmay Lokhande
 
 Interactive Tableau dashboard on PhonePe Pulse data (2018 to 2022).
 
@@ -9,6 +10,7 @@ Interactive Tableau dashboard on PhonePe Pulse data (2018 to 2022).
 - 10 selectable metrics: transaction value, transaction count, registered users, average transaction value, transactions per user, value per user, YoY value growth, YoY count growth, value CAGR, national share
 - Year and quarter selection
 - KPI cards, top 10 states, trend, payment categories and phone brands
+- District drill-down: click a state on the map to see its districts by transaction value
 
 ## Data
 `phonepe_all_data.csv` was prepared from the provided PhonePe Pulse files. District transaction and user files were merged; category and brand rows were stacked and marked by the `Data Type` column. The "top" files were left out because rankings come from the district data.
